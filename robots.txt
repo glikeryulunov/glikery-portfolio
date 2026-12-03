@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://glikeryulunov.github.io/glikery-portfolio/sitemap.xml
