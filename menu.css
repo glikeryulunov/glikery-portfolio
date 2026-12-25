@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "DGM Sprinter";
+  src: url("assets/fonts/DGMSprinter-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+.nav a {
+  font-family: "DGM Sprinter", sans-serif;
+  font-weight: 300;
+  letter-spacing: .09em;
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a:focus-visible {
+  color: #ed6e55;
+}

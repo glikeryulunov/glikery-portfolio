@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "iA Writer Duospace";
+  src: url("assets/fonts/iAWriterDuospace-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: #000;
+  color: #fff;
+}
+
+main {
+  width: min(640px, 92vw, max(270px, 92svh - 96px));
+  padding-block: 12px 20px;
+  container-type: inline-size;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 5cqw;
+  font: 400 11.6cqw/1 "iA Writer Duospace", monospace;
+  letter-spacing: .013em;
+  white-space: nowrap;
+}
+
+/* Keep the long research link on the first row when the menu wraps. */
+nav,
+nav span {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 4.5cqw;
+}
+
+nav {
+  margin-bottom: 1.6cqw;
+  font-size: clamp(12px, 2.1cqw, 14px);
+  line-height: 1.2;
+}
+
+nav a {
+  display: grid;
+  align-items: center;
+  min-height: 36px;
+  color: #e0dfdc;
+  white-space: nowrap;
+}
+
+nav a:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 2px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 640 / 555;
+}
