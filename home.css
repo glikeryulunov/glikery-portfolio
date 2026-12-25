@@ -10,13 +10,14 @@ body {
   min-height: 100vh;
   min-height: 100svh;
   display: grid;
+  grid-template-rows: 1fr auto;
   place-items: center;
   background: #000;
   color: #fff;
 }
 
 main {
-  width: min(640px, 92vw, max(270px, 92svh - 96px));
+  width: min(640px, 92vw, max(216px, 92svh - 142px));
   padding-block: 12px 20px;
   container-type: inline-size;
   text-align: center;
@@ -30,30 +31,13 @@ h1 {
   white-space: nowrap;
 }
 
-/* Keep the long research link on the first row when the menu wraps. */
-nav,
-nav span {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  column-gap: 4.5cqw;
-}
-
-nav {
+/* Keep the name and artwork together while letting the menu span the screen. */
+main .nav {
+  margin-inline: min(0px, calc(50% - 46vw));
   margin-bottom: 1.6cqw;
-  font-size: clamp(12px, 2.1cqw, 14px);
-  line-height: 1.2;
 }
 
-nav a {
-  display: grid;
-  align-items: center;
-  min-height: 36px;
-  color: #e0dfdc;
-  white-space: nowrap;
-}
-
-nav a:focus-visible {
+a:focus-visible {
   outline: 1px solid currentColor;
   outline-offset: 2px;
 }
@@ -63,4 +47,27 @@ img {
   width: 100%;
   height: auto;
   aspect-ratio: 640 / 555;
+}
+
+.home-contacts {
+  padding-bottom: clamp(12px, 2.4svh, 28px);
+  font: 300 16px/1.5 "DGM Sprinter", sans-serif;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.footer-links a {
+  padding-block: 8px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.footer-links a:is(:hover, :focus-visible) {
+  color: #ed6e55;
 }
